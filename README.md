@@ -45,5 +45,4 @@ Lantz, B. *Machine Learning with R*. Packt Publishing.
 
 ## AI use
 
-R code drafted with Claude (Anthropic) and reviewed by the group. Describe
-this in the report's AI-use disclosure.
+R code and Final Report drafted with Claude (Anthropic) and reviewed by the group. Further details are in the AI disclosure segment.
