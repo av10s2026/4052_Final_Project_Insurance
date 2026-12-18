@@ -1,0 +1,7 @@
+"model","spec","CV_RMSE","CV_MAE"
+"Raw, additive","Raw, additive",6153,4256
+"Log, additive (smearing)","Log, additive",9583,5164
+"Log, additive (naive exp)","Log, additive",8447,4262
+"Raw, interactions","Raw, interactions",4548,2480
+"Log, interactions (smearing)","Log, interactions",9896,5103
+"Log, interactions (naive exp)","Log, interactions",8386,4173

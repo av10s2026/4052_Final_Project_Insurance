@@ -1,0 +1,15 @@
+"model","smoker","n","RMSE","MAE"
+"MLR (raw charges, additive)","no",213,4748,2878
+"MLR (raw charges, additive)","yes",55,8774,8617
+"MLR (raw charges, interactions)","no",213,4173,2339
+"MLR (raw charges, interactions)","yes",55,1467,1066
+"MLR (log charges, interactions)","no",213,4163,2314
+"MLR (log charges, interactions)","yes",55,25207,18920
+"MLR (log charges, naive exp)","no",213,4236,1765
+"MLR (log charges, naive exp)","yes",55,19759,14921
+"GAM (dollar scale)","no",213,4181,2322
+"GAM (dollar scale)","yes",55,3196,2087
+"GAM (Gamma, log link)","no",213,4162,2267
+"GAM (Gamma, log link)","yes",55,18458,13835
+"Random forest","no",213,4498,2564
+"Random forest","yes",55,2028,1477

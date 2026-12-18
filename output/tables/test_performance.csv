@@ -1,0 +1,8 @@
+"model","RMSE","MAE","R2"
+"MLR (raw charges, additive)",5807,4056,0.788
+"MLR (raw charges, interactions)",3779,2078,0.91
+"MLR (log charges, interactions)",12007,5722,0.093
+"MLR (log charges, naive exp)",9715,4465,0.406
+"GAM (dollar scale)",3999,2274,0.899
+"GAM (Gamma, log link)",9148,4641,0.473
+"Random forest",4114,2341,0.893

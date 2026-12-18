@@ -1,0 +1,4 @@
+"comparison","mean_diff","sd_diff"
+"GAM - MLR",176,124
+"RF - MLR",218,94
+"RF - GAM",42,157

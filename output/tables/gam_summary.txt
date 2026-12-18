@@ -1,0 +1,30 @@
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+charges ~ smoker + sex + children + region + s(age) + s(bmi, 
+    by = smoker)
+
+Parametric coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)       8601.6      352.0  24.436  < 2e-16 ***
+smokeryes        24162.8      354.8  68.107  < 2e-16 ***
+sexmale           -506.5      284.5  -1.781   0.0752 .  
+children           624.2      124.4   5.018 6.14e-07 ***
+regionnorthwest   -317.6      405.7  -0.783   0.4339    
+regionsoutheast   -934.0      406.7  -2.296   0.0219 *  
+regionsouthwest  -1125.0      411.0  -2.737   0.0063 ** 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                   edf Ref.df       F p-value    
+s(age)           3.041  3.777 177.866  <2e-16 ***
+s(bmi):smokerno  1.483  1.838   0.474   0.516    
+s(bmi):smokeryes 7.826  8.654 115.375  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.852   Deviance explained = 85.5%
+-REML =  10478  Scale est. = 2.1184e+07  n = 1069

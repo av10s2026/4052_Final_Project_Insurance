@@ -1,0 +1,3 @@
+"model","CV_RMSE","CV_MAE"
+"Gaussian, identity",4650,2622
+"Gamma, log link",7987,4262

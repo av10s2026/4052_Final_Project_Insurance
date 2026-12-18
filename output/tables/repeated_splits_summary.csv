@@ -1,0 +1,4 @@
+"model","mean_RMSE","sd_RMSE","min_RMSE","max_RMSE","times_best"
+"MLR",4431,396,3480,5303,49
+"GAM",4607,414,3713,5495,1
+"RF",4649,369,3757,5449,0
